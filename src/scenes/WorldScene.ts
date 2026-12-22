@@ -1,6 +1,6 @@
 import Phaser from 'phaser';
 import { Terreno, T, type Suelo } from '../art/terrain'; import { PROPS } from '../art/props'; import { rng } from '../art/draw'; import type { Dir } from '../art/characters';
-import { texProp, texIcono, texLuz, texParticula } from '../utils/tex'; import { Laura, Juan, NPC, type Actor } from '../entities/Actor';
+import { texProp, texIcono, texLuz, texParticula, liberarNpcs } from '../utils/tex'; import { Laura, Juan, NPC, type Actor } from '../entities/Actor';
 import { mundo, MUNDOS, TXT, SECRETOS, fechaTexto, REL, type Mundo } from '../data';
 import { save } from '../systems/SaveManager'; import { audio } from '../systems/AudioManager'; import { input, type Accion } from '../systems/InputManager'; import { dialogo, type Hablante } from '../systems/DialogueManager';
 import { mostrarRecuerdo, precargar } from '../systems/MemoryManager'; import { logro, aviso } from '../systems/AchievementManager'; import { irA, titulo, cine } from '../systems/TransitionManager';
@@ -28,6 +28,7 @@ export abstract class WorldScene extends Phaser.Scene {
 
   init(): void { this.m = mundo(this.mid); this.npcs = []; this.solidos = []; this.puntos = []; this.cosas = []; this.ocupada = 0; this.camara = null; this.cerca = null; this.quieto = 0; this.brujT = 0; this.vel = 84; this.osc = undefined; this.luces = []; this.total = 0; this.viva = true; }
   create(): void {
+    liberarNpcs(this);
     this.construir();
     if (this.textures.exists('suelo')) this.textures.remove('suelo'); this.textures.addCanvas('suelo', this.ter.pintar()); this.add.image(0, 0, 'suelo').setOrigin(0).setDepth(-1000);
     this.bordes();

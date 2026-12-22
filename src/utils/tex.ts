@@ -4,6 +4,8 @@ const pon = (s: E, k: string, c: () => HTMLCanvasElement) => { if (!s.textures.e
 export function texHoja(s: E, k: string, L: Look): string { if (!s.textures.exists(k)) { const h = hojaDe(L), t = s.textures.addCanvas(k, h.c)!; h.frames.forEach((f) => t.add(f.n, 0, f.x, f.y, FRAME, FRAME)); } return k; }
 export const texPersona = (s: E, q: Quien, o: string): string => texHoja(s, `${q}:${o}`, LOOKS[q][o] ?? LOOKS[q].casual);
 export const texNpc = (s: E, n: number, tema: 'fiesta' | 'ciudad' | 'familia'): string => texHoja(s, `npc:${tema}:${n}`, lookNpc(n, tema));
+/** Los paseantes son distintos en cada mundo: se liberan al salir para no llenar la memoria del celular. */
+export const liberarNpcs = (s: E): void => { s.textures.getTextureKeys().filter((k) => k.startsWith('npc:')).forEach((k) => s.textures.remove(k)); };
 export const texProp = (s: E, k: string, v = 0): string => { const n = PROPS[k]?.v ?? 1; return pon(s, `p:${k}:${v % n}`, () => propCanvas(k, v % n)); };
 export const texIcono = (s: E, n: string): string => pon(s, 'i:' + n, () => icono(n));
 export const texCarro = (s: E, d: string): string => pon(s, 'carro:' + d, () => carro(d));

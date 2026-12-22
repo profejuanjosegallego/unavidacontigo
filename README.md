@@ -27,7 +27,7 @@ Abre la dirección que aparece en la terminal. No sirve abrir `index.html` con d
 
 | Acción | Teclado | Celular |
 |---|---|---|
-| Caminar | WASD o flechas | Palanca izquierda |
+| Caminar (en los mundos y en el mapa) | WASD o flechas | Palanca izquierda |
 | Interactuar y avanzar diálogos | E, Espacio o Enter | Botón del corazón o tocar el diálogo |
 | Álbum / Mapa / Pausa | R / M / Esc | Botones de arriba |
 
