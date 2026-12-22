@@ -1,0 +1,16 @@
+[
+  { "id": "comienzo", "nombre": "El comienzo de todo", "texto": "Encontraste a Juan en el jardín.", "icono": "flor" },
+  { "id": "beso", "nombre": "Nuestro primer beso", "texto": "25 de marzo de 2024.", "icono": "corazon" },
+  { "id": "hogar", "nombre": "Mi hogar eres tú", "texto": "Armaste nuestro primer hogar.", "icono": "llave" },
+  { "id": "navidad1", "nombre": "Nuestra primera Navidad", "texto": "Encendiste el árbol.", "icono": "estrella" },
+  { "id": "aventuras", "nombre": "Compañeros de aventuras", "texto": "Juegos, ramen y risas.", "icono": "control" },
+  { "id": "equipo", "nombre": "Somos un equipo", "texto": "Cruzaron juntos la meta.", "icono": "medalla" },
+  { "id": "orgulloso", "nombre": "Orgulloso de ti", "texto": "Reuniste las estrellas de tus sueños.", "icono": "suenos" },
+  { "id": "navidad2", "nombre": "Otra Navidad contigo", "texto": "Encontraste todos los regalos.", "icono": "regalo" },
+  { "id": "companeros", "nombre": "Compañeros de vida", "texto": "Dijeron que sí.", "icono": "anillos" },
+  { "id": "atardecer", "nombre": "Nuestro atardecer", "texto": "Vieron caer el sol juntos.", "icono": "concha" },
+  { "id": "suenos", "nombre": "Construyendo sueños", "texto": "Llenaste de luz nuestra casa.", "icono": "casa" },
+  { "id": "coleccionistas", "nombre": "Coleccionistas de recuerdos", "texto": "Las trece fotografías están en el álbum.", "icono": "camara" },
+  { "id": "navidad3", "nombre": "Nuestra primera Navidad como esposos", "texto": "25 de diciembre de 2026.", "icono": "eterno" },
+  { "id": "infinito", "nombre": "Amor infinito", "texto": "Llegaste hasta el final. Y apenas comenzamos.", "icono": "infinito" }
+]

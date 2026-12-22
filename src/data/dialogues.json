@@ -1,0 +1,248 @@
+{
+  "intro": [
+    "Entre millones de personas, miles de caminos y tantas casualidades, la vida decidió que nuestros caminos se encontraran.",
+    "Desde entonces, mi aventura favorita tiene tu nombre.",
+    "Hoy quiero invitarte a recorrer nuestra historia, recordar lo que hemos vivido y descubrir todo lo que significas para mí.",
+    "Este pequeño universo fue creado especialmente para ti, porque quería regalarte algo que no se pudiera comprar en ninguna tienda.",
+    "Cada escenario, cada fotografía y cada palabra guardan un pedacito de lo que siento por ti.",
+    "¿Estás lista, mi amor?"
+  ],
+  "animo": [
+    "Tranquila, mi amor. Aquí no se pierde: se vuelve a intentar.",
+    "Casi, casi. Yo tampoco le habría atinado a la primera.",
+    "Respira, amor. Tenemos toda la vida para intentarlo.",
+    "¡Uy, por un pelito! Dale otra vez, que yo te hago barra."
+  ],
+  "jardin": {
+    "inicio": ["Qué jardín tan bonito. Hay corazones brillando entre las flores… parece que alguien dejó un camino."],
+    "corazones": [
+      "Un corazón tibio. Adentro dice: «Sigue caminando, que vas bien».",
+      "«Hay encuentros que parecen casualidad y terminan siendo hogar».",
+      "«Hay sonrisas que se vuelven un lugar al que uno quiere volver. La tuya es una».",
+      "«Si el destino tuviera jardín, sería este».",
+      "«Ya casi. Alguien te está esperando al lado de la fuente»."
+    ],
+    "juan": [
+      "Hola, mi amor. ¿Recuerdas cómo comenzó todo?",
+      "Aquel día todavía no sabía que estaba frente a la mujer con la que terminaría compartiendo mi vida.",
+      "Si hubiera sabido todo lo hermoso que viviríamos, te habría abrazado un poquito más fuerte.",
+      "Si pudiera regresar a ese momento, volvería a buscarte, volvería a conocerte y volvería a enamorarme de ti."
+    ],
+    "despues": ["Quedémonos otro ratico aquí. Este jardín siempre va a ser nuestro."]
+  },
+  "puente": {
+    "inicio": ["La luna está bajita y el río suena suave. Juan te espera en el puente, pero la fecha de esta noche se rompió en tres pedacitos."],
+    "juan0": ["Mi amor, hay una fecha que quiero guardar para siempre, pero se me regaron los números por la orilla del río.", "Son tres fragmentos que brillan. ¿Me ayudas a encontrarlos?"],
+    "listo": ["¡Los encontraste! Ahora armemos la fecha juntos."],
+    "mensaje": [
+      "El 25 de marzo de 2024 comenzó una de las historias más bonitas de mi vida.",
+      "Ese primer beso fue apenas el comienzo de todos los besos que quiero darte durante el resto de nuestros días.",
+      "Desde entonces, cada vez que te beso, encuentro una razón más para agradecerle a la vida por haberte puesto en mi camino."
+    ],
+    "despues": ["Cada vez que vea una luna así, me voy a acordar de este puente."]
+  },
+  "hogar": {
+    "inicio": ["Cajas por todas partes y ni una silla para sentarse. Y aun así, qué felicidad."],
+    "juan0": ["¡Bienvenida a la casa, mi amor! Bueno… a las cajas.", "Coge una caja y llévala hasta el lugar que está brillando en el piso. Yo superviso, que eso también cansa."],
+    "cama": ["Mi momento favorito del día es cuando puedo terminarlo a tu lado."],
+    "cocina": ["Hasta cocinar juntos se convierte en una aventura."],
+    "sofa": ["No necesito grandes planes para ser feliz. Muchas veces me basta con estar sentado a tu lado."],
+    "puerta": ["Mi hogar no es una dirección. Mi hogar eres tú."],
+    "fin": ["Mira, amor. Ya no es una casa con cajas. Es la nuestra."],
+    "despues": ["¿Pedimos algo de comer o estrenamos la cocina?"]
+  },
+  "navidad24": {
+    "inicio": ["Una cabaña en el bosque, nieve de mentiras y olor a natilla. Solo falta algo: el árbol está apagadito."],
+    "juan0": ["Nuestra primera Navidad juntos, amor. ¡Y se me perdieron los adornos!", "Hay cinco escondidos por ahí. Tráelos y decoramos el árbol entre los dos."],
+    "adornos": ["Una bola roja, brillante como cuando te ríes.", "Una bola dorada. Se refleja una casa llena de gente que te quiere.", "Una campanita. Suena a novena.", "Un corazón de madera con dos iniciales: L y J.", "¡La estrella! Esta va de última, en la punta."],
+    "mensaje": [
+      "La Navidad siempre ha sido una época especial, pero desde que llegaste entendí que el mejor regalo no estaba debajo del árbol. Estaba a mi lado.",
+      "Mi deseo para todas las Navidades que nos quedan es seguir celebrándolas contigo."
+    ],
+    "despues": ["Quedó más lindo que el de cualquier centro comercial. Y no exagero."]
+  },
+  "aventuras": {
+    "inicio": ["Luces, música y gente disfrazada. Hoy la ciudad entera juega con ustedes."],
+    "juan0": ["¡Amor, mira todo esto! Hagamos el plan completo.", "Una partidita de arcade, la figura de colección, la espada legendaria y un buen ramen. ¿Le hacemos?"],
+    "arcade": ["¡Atrapaste todos los corazones! Quedaste de primera en el ranking: LAU."],
+    "figura": ["Una figura del Capitán Cóndor, héroe de los Andes. Edición limitadísima: solo hay una. Como tú."],
+    "espada": ["¡La espada salió de la piedra! Dicen que solo la levanta quien tiene el corazón valiente."],
+    "ramen": ["Dos tazones de ramen, humeantes. El mejor acompañamiento sigue siendo la conversación."],
+    "corazon": ["Entre tanta gente, este corazón te estaba esperando a ti."],
+    "fin": ["Qué día, mi amor. Ven, tomémonos la foto antes de que se nos olvide."],
+    "despues": ["¿Otra partida? Esta vez no me dejo ganar. Bueno… de pronto sí."]
+  },
+  "equipo": {
+    "inicio": ["La pista está lista, las montañas de Medellín miran desde lejos y hay alguien calentando a tu lado."],
+    "juan0": ["¿Lista, amor? Hoy no competimos entre nosotros: hoy llegamos juntos.", "Tú marcas el camino, subiendo y bajando de carril. Recoge corazones para darnos energía y esquiva los conos."],
+    "tropiezo": ["¡Upa! Tranquila, yo te espero.", "No pasa nada, amor. Seguimos.", "Agárrate de mí y arrancamos otra vez."],
+    "animo": ["¡Vas volando, mi amor!", "¡Ya falta menos, equipo!", "¡Mira la meta, amor! ¡Juntos!"],
+    "fin": ["¡Lo logramos! Los dos, al mismo tiempo. Como tiene que ser."],
+    "despues": ["¿Trotamos otro ratico o vamos por algo frío?"]
+  },
+  "logros": {
+    "inicio": ["Este campus está lleno de estrellas. Cada una guarda algo que te trajo hasta aquí."],
+    "juan0": ["Mi amor, este lugar lo hiciste tú, paso a paso.", "Busca las seis estrellas. Cada una tiene un pedazo de tu historia."],
+    "estrellas": {
+      "Esfuerzo": "Las madrugadas, los turnos largos, el cansancio que no te ganó.",
+      "Disciplina": "Seguir, incluso los días en que nadie estaba mirando.",
+      "Vocación": "Tus manos cuidan, tu voz calma. Ser enfermera no es solo lo que haces: es una manera de querer al mundo.",
+      "Perseverancia": "Cada vez que dijiste «una vez más» y lo volviste a intentar.",
+      "Inteligencia": "Esa forma tuya de entender lo que otros pasan por alto.",
+      "Amor": "Lo que le pones a todo. Incluso a mí."
+    },
+    "constelacion": ["Las seis están contigo. Ahora únelas en el cielo y mira lo que forman."],
+    "fin": ["¿Ves? Todo lo que eres tiene forma de corazón."],
+    "despues": ["Algún día le voy a contar a todo el mundo que me casé con esta mujer. Bueno, ya lo hago."]
+  },
+  "navidad25": {
+    "inicio": ["La chimenea encendida, estrellas en la ventana y un «amor, escondí unos regalos» que suena a travesura."],
+    "juan0": ["¡Segunda Navidad, mi amor! Este año me puse creativo.", "Escondí cinco regalos en los muebles. Yo te digo si estás fría, tibia o caliente."],
+    "regalos": [
+      "Otro diciembre, otro año de recuerdos y una certeza cada vez más grande: quiero que seas tú quien esté a mi lado en todas las etapas de mi vida.",
+      "No necesito una vida perfecta. Necesito una vida contigo.",
+      "Gracias por construir conmigo algo tan bonito.",
+      "Vale por un abrazo sin límite de tiempo. No vence nunca.",
+      "Vale por todos los buñuelos que quieras y alguien con quien compartirlos."
+    ],
+    "vacio": ["Aquí solo hay pelusas. Y una media perdida.", "Nada por aquí… pero qué bonito se ve todo contigo buscando.", "Vacío. Juan se está haciendo el inocente."],
+    "fin": ["Los encontraste todos. Pero te confieso algo: el regalo es mío, porque estás aquí."],
+    "despues": ["Quedémonos viendo la chimenea. No hay afán."]
+  },
+  "boda": {
+    "inicio": ["6 de agosto de 2026. Son casi las cuatro de la tarde y las campanas ya quieren sonar."],
+    "guia": ["Los anillos no aparecen por ninguna parte. Búscalos con calma: hoy nada puede salir mal."],
+    "anillo1": ["El anillo de Juan. Por dentro dice: Laura."],
+    "anillo2": ["Tu anillo. Por dentro dice: Juan José."],
+    "pasillo": ["Todo está listo. Él te está esperando en el altar. Camina despacio, que este momento es tuyo."],
+    "votos": ["Ahí vienes… y se me olvidó cómo se respira.", "Laura, te elijo. Hoy, mañana y todos los días que me regale la vida."],
+    "si": ["Sí. Mil veces sí."],
+    "despues": ["¡Qué fiesta la que nos espera, mi esposa! Me encanta decirlo: mi esposa."]
+  },
+  "playa": {
+    "inicio": ["Arena tibia, brisa salada y una sola tarea: ser felices."],
+    "juan0": ["Mi esposa hermosa, ¿caminamos por la orilla?", "Dicen que hay cinco conchas especiales. Algunas están enterradas: busca la arena que brilla."],
+    "conchas": [
+      "Quiero conocer muchos lugares contigo.",
+      "Quiero contemplar cientos de atardeceres a tu lado.",
+      "El mar, el cielo y el atardecer eran hermosos, pero tú seguías siendo lo más bonito frente a mis ojos.",
+      "No importa cuántos lugares conozcamos. Mi destino favorito siempre será donde estés tú.",
+      "Esta concha guarda el sonido exacto de tu risa mezclada con las olas."
+    ],
+    "atardecer": ["Amor, mira el cielo. Ven, sentémonos frente al mar."],
+    "despues": ["Si cierro los ojos, todavía escucho este mar."]
+  },
+  "calasanz": {
+    "inicio": ["Septiembre de 2026. Una llave nueva, una puerta nueva y la misma persona de siempre al lado."],
+    "juan0": ["Llegamos, mi amor. Nuestra casa en Calasanz.", "Está oscurita todavía. Encendamos las luces y pongámosla linda, a nuestro gusto."],
+    "luces": ["Cada rincón de nuestra casa guarda un pedacito de nosotros.", "Cada cosa que hemos construido representa nuestro esfuerzo, nuestros sueños y las ganas de seguir creciendo juntos.", "Quiero que este hogar siempre sea tu lugar seguro, donde puedas descansar, ser tú misma y sentirte profundamente amada."],
+    "decorar": ["¡Qué diferencia! Ahora nos faltan los detalles: las plantas, los libros, los cuadros y los cojines."],
+    "fin": ["Mira esto, amor. Lo soñamos tanto… y aquí estamos."],
+    "despues": ["¿Vemos una serie o salimos al balcón a mirar Medellín?"]
+  },
+  "familia": {
+    "inicio": ["¡Maletas en el baúl, música a todo volumen y la familia lista! El álbum de viajes tiene seis espacios vacíos."],
+    "postales": [
+      { "nombre": "La montaña", "texto": "Aire fresco, agua de panela y curvas que se disfrutan cantando." },
+      { "nombre": "El pueblo", "texto": "Balcones de colores, café en la plaza y cero afán." },
+      { "nombre": "El lago", "texto": "Tan quieto que el cielo bajó a mirarse." },
+      { "nombre": "El cafetal", "texto": "Huele a mañana, a casa de abuelos, a Colombia." },
+      { "nombre": "El mirador", "texto": "Desde aquí todo se ve pequeño, menos lo que siento por ti." },
+      { "nombre": "Santa Marta en familia", "texto": "Del 14 al 18 de diciembre de 2026. El mar, los nuestros y una maleta llena de arena." }
+    ],
+    "fin": ["¡Álbum completo! Aunque, si me preguntas, todavía le faltan muchas páginas."],
+    "despues": ["¿Para dónde cogemos ahora, copilota?"]
+  },
+  "navidad26": {
+    "inicio": ["25 de diciembre de 2026. Las luces titilan, la casa huele a Navidad y en las paredes está toda nuestra historia."],
+    "juan0": ["Feliz Navidad, mi esposa.", "En esta casa hay trece corazones, uno por cada foto de nuestra historia. Encuéntralos todos… que al final hay un regalo para ti."],
+    "mensaje": [
+      "Esta es nuestra primera Navidad como esposos.",
+      "Y aunque hemos vivido muchas cosas hermosas, siento que todavía estamos comenzando la mejor parte de nuestra historia.",
+      "Gracias por ser mi compañera, mi esposa, mi confidente, mi mejor amiga y mi amor.",
+      "Si pudiera pedir un solo regalo para todas las Navidades que vienen, pediría seguir teniendo la oportunidad de despertar a tu lado.",
+      "Este videojuego es mi manera de decirte que cada recuerdo contigo merece ser guardado para siempre."
+    ],
+    "regalo": ["Apareció un regalo junto al árbol. La tarjeta dice: «Para Laura. Ábrelo cuando estés lista»."],
+    "secreto": ["Dentro del regalo hay un camino. No es un recuerdo… es todo lo que viene."],
+    "despues": ["Ven, abrázame. Este es mi lugar favorito."]
+  },
+  "futuro": {
+    "inicio": ["Este camino todavía no ha pasado. Es lo que Juan imagina cuando piensa en ustedes."],
+    "etapas": [
+      { "titulo": "Viajar juntos", "texto": "Quiero conocerte en todas tus edades." },
+      { "titulo": "Cumplir nuestros sueños", "texto": "Quiero amar a la Laura de hoy, a la de mañana y a la que algún día tendrá el cabello blanco." },
+      { "titulo": "Celebrar aniversarios", "texto": "Cada 6 de agosto, el mismo brindis y la misma respuesta: sí." },
+      { "titulo": "Cocinar juntos", "texto": "Tú le pones la sazón. Yo lavo los platos. Bueno… casi siempre." },
+      { "titulo": "Bailar en nuestra casa", "texto": "Quiero seguir haciéndote reír cuando hayamos contado las mismas historias cientos de veces." },
+      { "titulo": "Compartir con nuestras familias", "texto": "Una mesa larga, muchas voces y tu mano debajo del mantel." },
+      { "titulo": "Contemplar atardeceres", "texto": "Quiero seguir tomándote de la mano cuando nuestros pasos sean más lentos." },
+      { "titulo": "Envejecer juntos", "texto": "Quiero seguir mirándote con el mismo amor con el que te miro hoy." }
+    ],
+    "fin": ["No sé cuántos años nos regalará la vida, pero quiero compartir contigo todos los que me correspondan."],
+    "banca": ["Ven, mi viejita hermosa. Sentémonos un ratico."]
+  },
+  "codigo": [
+    { "titulo": "amor.js", "codigo": "while (vida) {\n    amar(Laura);\n    cuidar(Laura);\n    elegir(Laura);\n}", "mensaje": "El único bucle infinito que jamás querría corregir." },
+    { "titulo": "constantes.js", "codigo": "const miPersonaFavorita = \"Laura\";\nconst amor = Infinity;", "mensaje": "Hay constantes que nunca deberían cambiar." },
+    { "titulo": "terminal", "codigo": "> buscar_amor_de_mi_vida\n\nResultado encontrado: Laura\n\nCompatibilidad emocional: infinita\nEstado: felizmente casados\nFecha de inicio: 25/03/2024\nFecha de finalización: nunca", "mensaje": "Después de tantas líneas de código, encontré en ti la respuesta más bonita." }
+  ],
+  "secretos": [
+    "Mi mejor decisión no fue enamorarme de ti, sino elegir seguir enamorándome de ti cada día.",
+    "Si alguna vez olvidas lo hermosa que eres, ven a mirarte a través de mis ojos.",
+    "No eres solamente parte de mis planes. Eres la persona con la que quiero construirlos.",
+    "Mi enfermera favorita terminó curándome de imaginar una vida en soledad.",
+    "Amo tus virtudes, tus locuras, tus ocurrencias y hasta esas pequeñas cosas que tú consideras defectos.",
+    "No quiero prometerte que nunca tendremos dificultades. Quiero prometerte que no tendrás que enfrentarlas sola.",
+    "De todos los códigos que he escrito, nuestra historia es mi proyecto favorito.",
+    "En un universo lleno de posibilidades, mi respuesta siempre serías tú.",
+    "Mi lugar favorito en el mundo sigue siendo entre tus brazos.",
+    "No necesito que todos los días sean extraordinarios. Necesito que podamos compartirlos.",
+    "Tu sonrisa tiene esa capacidad inexplicable de mejorar mi día.",
+    "Me encanta ser tu esposo.",
+    "Quiero que siempre tengas la certeza de que eres profundamente amada.",
+    "Si pudiera regalarte algo infinito, serían todas las razones por las que te amo.",
+    "Gracias por hacer de nuestra vida cotidiana algo extraordinario.",
+    "Mi paz tiene mucho que ver con escuchar tu voz y sentirte cerca.",
+    "Quiero ser ese abrazo al que siempre puedas regresar.",
+    "No me enamoré solamente de tu belleza. Me enamoré de la mujer que eres.",
+    "Eres mi persona favorita para compartir buenas noticias, malas noticias y absolutamente ninguna noticia.",
+    "Mi amor por ti no necesita una fecha especial para celebrarse.",
+    "Quiero seguir conquistándote incluso después de haberme casado contigo.",
+    "Si el tiempo pudiera detenerse, elegiría uno de esos momentos en los que estamos abrazados.",
+    "Me siento afortunado de poder decir nosotros.",
+    "Mi futuro favorito es aquel en el que seguimos juntos.",
+    "Gracias por existir, mi amor."
+  ],
+  "carta": [
+    "Mi amor:",
+    "Si llegaste hasta aquí, acabas de recorrer una pequeña parte de lo que significa nuestra historia para mí.",
+    "Gracias por llegar a mi vida, por enseñarme nuevas formas de amar, por acompañarme en mis sueños y por permitirme ser parte de los tuyos.",
+    "Admiro la mujer que eres, tu vocación, tu fortaleza, tu sensibilidad y esa manera tan tuya de hacer que mi mundo sea mejor.",
+    "Sé que no soy perfecto, que tengo defectos y que todavía tengo mucho por aprender. Pero hay algo de lo que estoy completamente seguro: quiero seguir aprendiendo a amarte mejor cada día.",
+    "Quiero cuidarte cuando estés cansada, abrazarte cuando el mundo pese demasiado, celebrar tus triunfos y recordarte siempre lo maravillosa que eres.",
+    "Quiero que nunca dudes del lugar que ocupas en mi vida.",
+    "Eres mi esposa, mi compañera de aventuras, mi hogar y el amor con el que quiero envejecer.",
+    "Gracias por cada abrazo, cada beso, cada conversación, cada viaje, cada comida juntos, cada risa y cada momento en el que simplemente me has permitido estar a tu lado.",
+    "Amo a la mujer que conocí, amo a la mujer con la que me casé y amaré a todas las versiones de ti que todavía me quedan por conocer.",
+    "Si la vida fuera un videojuego y tuviera la posibilidad de comenzar nuevamente, volvería a elegir el mismo camino, siempre que al final de ese camino estuvieras tú.",
+    "No cambiaría nuestra historia por ninguna otra.",
+    "Laura, este juego tiene un final porque tuve que programarlo. Pero mi amor por ti no tiene una última pantalla.",
+    "Te amo, mi esposa hermosa.",
+    "Hoy, mañana y durante todas las vidas que pudiera vivir.",
+    "Feliz Navidad, mi amor.",
+    "Con todo mi corazón,",
+    "Tu esposo,",
+    "Juan José Gallego Mesa."
+  ],
+  "creditos": [
+    ["Dirección creativa", "Juan José Gallego Mesa"],
+    ["Protagonista", "Laura, el amor de mi vida"],
+    ["Historia", "Dos personas que decidieron construir una vida juntas"],
+    ["Inspiración", "Cada momento que hemos compartido"],
+    ["Banda sonora", "Nuestro destino"],
+    ["", "Desarrollado con tecnología, recuerdos y muchísimo amor."],
+    ["", "Dedicado especialmente a mi esposa."],
+    ["", "Navidad de 2026"]
+  ]
+}

@@ -1,0 +1,4 @@
+// Sirve dist/ bajo /unavidacontigo/, igual que GitHub Pages (distingue mayúsculas y no reescribe rutas).
+import { createServer } from 'http'; import { readFile } from 'fs/promises'; import { extname, join, normalize } from 'path';
+const B = '/unavidacontigo/', M = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript', '.css': 'text/css', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.woff2': 'font/woff2' };
+createServer(async (q, r) => { let u = decodeURIComponent(new URL(q.url, 'http://x').pathname); if (!u.startsWith(B)) { r.writeHead(404); return r.end('fuera de la base'); } u = u.slice(B.length) || 'index.html'; try { const f = await readFile(join('dist', normalize(u).replace(/^(\.\.[\\/])+/, ''))); r.writeHead(200, { 'content-type': M[extname(u)] ?? 'application/octet-stream' }); r.end(f); } catch { r.writeHead(404); r.end('no existe'); } }).listen(4173);

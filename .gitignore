@@ -1,0 +1,9 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.DS_Store
+*.log
+# Originales de las fotos: el juego usa las copias de public/assets/photos
+/*.jpeg
+/*.jpg

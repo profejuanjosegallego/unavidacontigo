@@ -1,0 +1,7 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#8a93a8;line-height:0"><script type="module">
+import { PROPS, propCanvas, carro } from '/src/art/props.ts'; import { ICONOS, icono } from '/src/art/icons.ts';
+const add=(c,k=2)=>{const d=document.createElement('canvas');d.width=c.width;d.height=c.height;d.getContext('2d').drawImage(c,0,0);d.style.cssText=`width:${c.width*k}px;image-rendering:pixelated;margin:3px;vertical-align:bottom`;document.body.append(d)};
+ICONOS.forEach(i=>add(icono(i),3));document.body.append(document.createElement('br'));
+for(const k in PROPS)add(propCanvas(k)); for(const d of ['left','right','up','down'])add(carro(d));
+document.title='listo';
+</script>

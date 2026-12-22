@@ -1,0 +1,10 @@
+import { Panoramica } from './MainMenuScene'; import { panorama } from '../art/backdrop'; import { h, raiz, boton, ico } from '../ui/dom'; import { TXT } from '../data'; import { escribir } from '../systems/DialogueManager'; import { input } from '../systems/InputManager'; import { audio } from '../systems/AudioManager'; import { save } from '../systems/SaveManager'; import { irA } from '../systems/TransitionManager';
+export class IntroScene extends Panoramica {
+  constructor() { super('IntroScene'); }
+  protected pintar(W: number, H: number): void { this.fondo('fondo-intro', panorama('noche', W, H, 0.86)); this.flota(W, H, 'chispa', 40, H * 0.3); this.flota(W, H, 'petalo', 12, 0); for (let i = 0; i < 3; i++) { const e = this.add.rectangle(W * (0.3 + i * 0.25), H * 0.1, 14, 1, 0xffffff).setAlpha(0).setAngle(25); this.tweens.add({ targets: e, x: '+=130', y: '+=60', alpha: { from: 0.9, to: 0 }, duration: 900, delay: 1500 + i * 3100, repeat: -1, repeatDelay: 7000 }); } }
+  create(): void {
+    this.montar(); audio.musica('destino'); const p = h('p'), b = boton([ico('corazon', 24), 'Comenzar nuestra aventura'], () => fin(), '.pri'), el = h('div.narrador', {}, p, b, boton('Saltar', () => fin(), '.saltarse')); b.style.visibility = 'hidden'; raiz().append(el); let i = -1, e: ReturnType<typeof escribir> | undefined, ya = false;
+    const fin = () => { if (ya) return; ya = true; save.p.iniciada = save.p.intro = true; save.guardar(); void irA(this, 'FirstDateScene'); }; const ult = TXT.intro.length - 1;
+    const sigue = () => { if (e && !e.listo()) { e.saltar(); return; } if (i === ult) return; i++; p.animate?.([{ opacity: 0 }, { opacity: 1 }], 500); e = escribir(p, TXT.intro[i]); if (i === ult) void e.fin.then(() => { b.style.visibility = ''; b.focus(); }); }; const quitar = input.apilar((a) => { if (a === 'ok' || a === 'der') { if (i === ult && e?.listo()) fin(); else sigue(); } if (a === 'pausa') fin(); }); el.addEventListener('click', sigue); sigue(); this.events.once('shutdown', () => { quitar(); el.remove(); });
+  }
+}

@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><body style="margin:0;background:#7fb069"><script type="module">
+import { LOOKS, hojaDe, retrato, lookNpc } from '/src/art/characters.ts';
+const q=new URLSearchParams(location.search);const z=+(q.get('z')||2);
+const add=(c,k=z)=>{c.style.cssText=`width:${c.width*k}px;image-rendering:pixelated`;document.body.append(c)};
+if(q.get('o')){for(const w of ['laura','juan'])add(hojaDe(LOOKS[w][q.get('o')]).c)}
+else if(q.get('r')){for(const w of ['laura','juan'])for(const o in LOOKS[w])add(retrato(LOOKS[w][o]))}
+else for(const w of ['laura','juan'])for(const o in LOOKS[w]){const h=hojaDe(LOOKS[w][o]).c;const c=document.createElement('canvas');c.width=96;c.height=48;const g=c.getContext('2d');g.drawImage(h,0,0,48,48,0,0,48,48);g.drawImage(h,0,48,48,48,48,0,48,48);add(c)}
+document.title='listo';
+</script>
